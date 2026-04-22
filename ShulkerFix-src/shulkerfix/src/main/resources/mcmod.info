@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "shulkerfix",
+    "name": "ShulkerFix",
+    "description": "Allows 127-stacks to be pushed into shulker boxes without splitting. Fixes hotbar-swap (1-9 keys) and adds a dedicated push-to-shulker keybind (default: grave `).",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["slimjim"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
